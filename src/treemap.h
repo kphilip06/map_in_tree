@@ -3,7 +3,7 @@
 
 #include <string>
 #include "KeyValuePair.hpp"
-#include "SplayTree.hpp"
+#include "splaytree.h"
 
 class TreeMap {
 private:

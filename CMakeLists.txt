@@ -19,7 +19,8 @@ add_executable(factorial_test tests/factorial_test.cpp src/keyvaluepair.cpp
         src/splaytree.h
         src/treemap.h
         src/treemap.cpp
+        src/treemap.hpp
 )
-add_executable(main main.cpp src/keyvaluepair.cpp)
+add_executable(main main.cpp src/keyvaluepair.cpp src/treemap.cpp)
 
 target_link_libraries(factorial_test PRIVATE Catch2::Catch2WithMain)

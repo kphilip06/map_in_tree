@@ -1,10 +1,10 @@
 #include <iostream>
-#include "src\treemap.h"
+#include "src/TreeMap.hpp"
 
 int main() {
   TreeMap map;
 
-  // Insert key-value pairs into the tree map
+  // Insert a number of key-value pairs into the tree map
   map.insert("keyOne", "valueOne");
   map.insert("keyTwo", "valueTwo");
   map.insert("keyThree", "valueThree");
@@ -20,6 +20,8 @@ int main() {
 
   // Deletes the key-value pair from the tree map
   std::cout << map.deleteKey("keyOne") << "\n";
+
+  // Verify deletion (prints empty string)
   std::cout << map.get("keyOne") << "\n";
 
   return 0;
